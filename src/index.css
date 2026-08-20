@@ -1,0 +1,270 @@
+/* =========================================================
+   GREEN SOLAR GLOBAL FOUNDATION
+   PREMIUM FUTURISTIC THEME
+   ========================================================= */
+
+
+:root {
+
+  --gs-green: #6fcf7b;
+  --gs-green-dark: #2f8a4c;
+
+  --gs-bg: #f7faf7;
+  --gs-surface: #ffffff;
+
+  --gs-text: #101812;
+  --gs-muted: rgba(16,24,18,0.55);
+
+  --gs-border: rgba(16,24,18,0.08);
+
+  --gs-dark: #0d1d13;
+
+  --gs-shadow:
+    0 25px 80px rgba(16,24,18,0.10);
+
+
+  --gs-ease:
+    cubic-bezier(.22,1,.36,1);
+
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+
+  line-height: 1.5;
+
+  font-weight: 400;
+
+  color: var(--gs-text);
+
+  background: var(--gs-bg);
+
+
+  font-synthesis: none;
+
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+
+  -moz-osx-font-smoothing: grayscale;
+
+}
+
+
+
+*,
+*::before,
+*::after {
+
+  box-sizing: border-box;
+
+}
+
+
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+
+
+body {
+
+  margin:0;
+
+  min-width:320px;
+
+  background:
+    var(--gs-bg);
+
+}
+
+
+
+#root {
+
+  width:100%;
+
+  min-height:100vh;
+
+  overflow:hidden;
+
+}
+
+
+
+a {
+
+  color:inherit;
+
+  text-decoration:none;
+
+}
+
+
+
+button {
+
+  font-family:inherit;
+
+  cursor:pointer;
+
+}
+
+
+
+img {
+
+  max-width:100%;
+
+  display:block;
+
+}
+
+
+
+/* =========================================================
+   TYPOGRAPHY
+   ========================================================= */
+
+
+h1,
+h2,
+h3,
+h4 {
+
+  margin:0;
+
+  color:var(--gs-text);
+
+  letter-spacing:-0.04em;
+
+}
+
+
+
+h1 {
+
+  font-size:
+    clamp(42px,6vw,80px);
+
+  line-height:1.05;
+
+}
+
+
+
+h2 {
+
+  font-size:
+    clamp(30px,4vw,52px);
+
+  line-height:1.1;
+
+}
+
+
+
+h3 {
+
+  font-size:
+    clamp(22px,3vw,34px);
+
+}
+
+
+
+p {
+
+  margin:0;
+
+}
+
+
+
+/* =========================================================
+   PREMIUM SCROLLBAR
+   ========================================================= */
+
+
+::-webkit-scrollbar {
+
+  width:10px;
+
+}
+
+
+::-webkit-scrollbar-track {
+
+  background:#eef5ef;
+
+}
+
+
+::-webkit-scrollbar-thumb {
+
+  background:#75c982;
+
+  border-radius:20px;
+
+}
+
+
+
+::-webkit-scrollbar-thumb:hover {
+
+  background:#4da95d;
+
+}
+
+
+
+/* =========================================================
+   SELECTION
+   ========================================================= */
+
+
+::selection {
+
+  background:
+    rgba(111,207,123,.25);
+
+  color:#102317;
+
+}
+
+
+
+/* =========================================================
+   MOBILE OPTIMIZATION
+   ========================================================= */
+
+
+@media(max-width:1024px){
+
+  body {
+
+    font-size:16px;
+
+  }
+
+}
+
+
+
+@media(max-width:600px){
+
+  h1 {
+
+    font-size:40px;
+
+  }
+
+}
